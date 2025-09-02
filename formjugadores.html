@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<HTML lang="es">
+<HEAD>
+  <meta charset="UTF-8">
+  <title>Registro Torneo de Videojuegos</title>
+</HEAD>
+<BODY>
+
+<h2>Registro para un Torneo de Videojuegos</h2>
+
+<form action="resultado.html" method="POST">
+  <table border="1" cellpadding="10" >
+    <tr>
+      <td><label for="nombre">Nombre del jugador:</label></td>
+      <td>
+        <input type="text" id="nombre" name="nombre"
+               required minlength="3" maxlength="15">
+      </td>
+    </tr>
+
+    <tr>
+      <td><label for="correo">Correo:</label></td>
+      <td>
+        <input type="email" id="correo" name="correo" required>
+      </td>
+    </tr>
+
+    <tr>
+      <td><label for="edad">Edad:</label></td>
+      <td>
+        <input type="number" id="edad" name="edad"
+               required min="12" max="40">
+      </td>
+    </tr>
+
+    <tr>
+      <td><label for="nick">Nickname:</label></td>
+      <td>
+        <input type="text" id="nick" name="nick"
+               pattern="[A-Za-z0-9]+"
+               title="Solo letras y números" required>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Categoría:</td>
+      <td>
+        <input type="radio" id="cat-p" name="categoria" value="Principiante" required>
+        <label for="cat-p">Principiante</label>
+
+        <input type="radio" id="cat-i" name="categoria" value="Intermedio">
+        <label for="cat-i">Intermedio</label>
+
+        <input type="radio" id="cat-e" name="categoria" value="Experto">
+        <label for="cat-e">Experto</label>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Juegos favoritos:</td>
+      <td>
+        <input type="checkbox" id="fifa" name="juegos" value="FIFA">
+        <label for="fifa">FIFA</label>
+
+        <input type="checkbox" id="lol" name="juegos" value="LoL">
+        <label for="lol">LoL</label>
+
+        <input type="checkbox" id="mc" name="juegos" value="Minecraft">
+        <label for="mc">Minecraft</label>
+      </td>
+    </tr>
+
+    <tr>
+      <td><label for="fecha">Fecha inscripción:</label></td>
+      <td>
+        <input type="date" id="fecha" name="fecha"
+               min="2025-01-01" max="2025-12-31" required>
+      </td>
+    </tr>
+
+    <tr>
+      <td colspan="2" align="center">
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Restablecer">
+      </td>
+    </tr>
+  </table>
+</form>
+
+</BODY>
+</HTML>
